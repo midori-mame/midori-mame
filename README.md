@@ -1,5 +1,6 @@
-## Hi there 👋
+## hello hello
 
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=mame)](https://solved.ac/mame/)
 <!--
 **midori-mame/midori-mame** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
